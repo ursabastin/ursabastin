@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=181816&height=132&section=header&text=Richard%20Sabastin&fontSize=38&fontColor=ECE9DF&fontAlignY=45&desc=BCA%20Science%20%C2%B7%20Building%20web%20apps%20and%20tools%20in%20Rust&descSize=14&descColor=B8B3A8&descAlignY=72" width="100%" alt="Richard Sabastin" />
-
-<br />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=181816&height=170&section=header&text=Richard%20Sabastin&fontSize=42&fontColor=ECE9DF&fontAlignY=38&desc=BCA%20Student%20%C2%B7%20Building%20things%20I%20want%20to%20exist%2C%20powered%20by%20AI&descSize=15&descColor=D4A84B&descAlignY=62" width="100%" alt="Richard Sabastin Header" />
 
 <p>
   <a href="https://www.ursabastin.me/"><img src="https://img.shields.io/badge/ursabastin.me-181816?style=flat-square&labelColor=9A6B10" alt="Website" /></a>
@@ -10,39 +8,45 @@
   <a href="https://www.youtube.com/@ursabastin"><img src="https://img.shields.io/badge/YouTube-181816?style=flat-square&logo=youtube&logoColor=ECE9DF" alt="YouTube" /></a>
   <a href="https://www.instagram.com/ursabastin/"><img src="https://img.shields.io/badge/Instagram-181816?style=flat-square&logo=instagram&logoColor=ECE9DF" alt="Instagram" /></a>
   <a href="https://x.com/ursabastin"><img src="https://img.shields.io/badge/X-181816?style=flat-square&logo=x&logoColor=ECE9DF" alt="X" /></a>
+  <img src="https://komarev.com/ghpvc/?username=ursabastin&style=flat-square&color=9A6B10&label=VIEWS" alt="Profile Views" />
 </p>
 
 </div>
 
-Hi, I'm Richard—a BCA Science student based in India. I like building simple, useful software from scratch and improving it step by step.
+---
 
-Right now most of my time goes into **Rust** (web frontends in WASM + Axum backends), deploying things on small Linux servers, and keeping my daily college study notes in public.
+### About Me
 
-### What I'm Working On
+Hi, I'm Richard—a BCA Science student from India.
 
-- [**nestofpicks.store**](https://nestofpicks.store/) — A live print-on-demand store and admin panel written in Rust (`Leptos`, `Axum`, `PostgreSQL`, `Redis`, `Cloudflare R2`, `Typst` for GST invoices). Running on a single EC2 instance behind Caddy.
-- [**ursabastin-web**](https://github.com/ursabastin/ursabastin-web) — My personal site ([ursabastin.me](https://www.ursabastin.me/)), compiled to WebAssembly with Leptos and Trunk.
-- [**airi**](https://github.com/ursabastin/airi) — My fork of `moeru-ai/airi`, hooking it up over MCP to automate daily tasks on my machine.
-- [**bca-coursework**](https://github.com/ursabastin/bca-coursework) — College notes, assignments, and fundamentals I study and push regularly.
+To be upfront: **most of the code in my repos is written with AI.** I'm not pretending to be a senior engineer typing thousands of lines from memory. I'm just someone who has a clear picture of what I want to exist, so I use AI to build it—setting the direction, deciding how it should look and behave, testing what breaks, deploying it live, and studying how the pieces work along the way.
 
-### Tools I Use
+| How I Work | |
+| :--- | :--- |
+| **What I do** | Pick the problem, decide the specs & UX, guide the AI agents, break things, deploy, and learn from the code |
+| **What AI does** | Writes the bulk of the implementation, boilerplate, and fast iterations |
+| **Why I say it openly** | Because I'd rather be honest about how I build real things than pretend I coded everything solo |
 
-<p>
-  <img src="https://img.shields.io/badge/Rust-181816?style=flat-square&logo=rust&logoColor=ECE9DF" alt="Rust" />
-  <img src="https://img.shields.io/badge/WebAssembly-181816?style=flat-square&logo=webassembly&logoColor=ECE9DF" alt="WebAssembly" />
-  <img src="https://img.shields.io/badge/PostgreSQL-181816?style=flat-square&logo=postgresql&logoColor=ECE9DF" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Redis-181816?style=flat-square&logo=redis&logoColor=ECE9DF" alt="Redis" />
-  <img src="https://img.shields.io/badge/Docker-181816?style=flat-square&logo=docker&logoColor=ECE9DF" alt="Docker" />
-  <img src="https://img.shields.io/badge/Linux-181816?style=flat-square&logo=linux&logoColor=ECE9DF" alt="Linux" />
-  <img src="https://img.shields.io/badge/Cloudflare-181816?style=flat-square&logo=cloudflare&logoColor=ECE9DF" alt="Cloudflare" />
-  <img src="https://img.shields.io/badge/Caddy-181816?style=flat-square&logo=caddy&logoColor=ECE9DF" alt="Caddy" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-181816?style=flat-square&logo=tailwindcss&logoColor=ECE9DF" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Python-181816?style=flat-square&logo=python&logoColor=ECE9DF" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-181816?style=flat-square&logo=typescript&logoColor=ECE9DF" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/FFmpeg-181816?style=flat-square&logo=ffmpeg&logoColor=ECE9DF" alt="FFmpeg" />
-</p>
+---
 
-### Activity
+### Things I've Built & Shipped (With AI)
+
+- [**nestofpicks.store**](https://nestofpicks.store/) — A live print-on-demand store and admin dashboard built with Rust (`Leptos`, `Axum`, `PostgreSQL`, `Redis`, `Cloudflare R2`, `Typst`), deployed on EC2 + Caddy.
+- [**ursabastin-web**](https://github.com/ursabastin/ursabastin-web) — My personal site live at [ursabastin.me](https://www.ursabastin.me/), compiled to WebAssembly with Leptos and Trunk.
+- [**airi**](https://github.com/ursabastin/airi) — My fork of `moeru-ai/airi`, wiring it up over MCP so I can talk to it and get daily system tasks done.
+- [**bca-coursework**](https://github.com/ursabastin/bca-coursework) — College notes, assignments, and fundamentals I actually study and push myself.
+
+---
+
+### Stack & Tools Around My Projects
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=rust,wasm,postgres,redis,docker,linux,cloudflare,tailwind,py,ts,git,github&theme=dark" alt="Tech Stack Icons" />
+</div>
+
+---
+
+### Live GitHub Visuals
 
 <div align="center">
 
@@ -50,6 +54,13 @@ Right now most of my time goes into **Rust** (web frontends in WASM + Axum backe
 
 <br /><br />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ursabastin&bg_color=181816&color=ECE9DF&line=C89228&point=ECE9DF&area=true&area_color=9A6B10&custom_title=Contributions&border_color=2E2D2A&radius=6" width="100%" alt="Contribution Graph" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ursabastin&theme=github_dark" height="180" alt="Repos per Language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ursabastin&theme=github_dark&utcOffset=5.5" height="180" alt="Commit Time (IST)" />
+
+<br /><br />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ursabastin&bg_color=181816&color=ECE9DF&line=C89228&point=ECE9DF&area=true&area_color=9A6B10&custom_title=Contribution%20Activity&border_color=2E2D2A&radius=6" width="100%" alt="Contribution Activity Graph" />
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=181816&height=90&section=footer" width="100%" alt="Footer" />
