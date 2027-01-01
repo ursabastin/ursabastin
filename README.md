@@ -37,12 +37,12 @@ flowchart LR
 
 ### Live Systems & Repositories
 
-| Project | What It Is | Live Status |
-| :--- | :--- | :--- |
-| [**nestofpicks.store**](https://nestofpicks.store/) | Live print-on-demand storefront & merchant dashboard deployed on EC2 + Caddy | ![Status](https://img.shields.io/website?url=https%3A%2F%2Fnestofpicks.store&up_message=online&up_color=1E6B4B&down_message=offline&down_color=B33A3A&style=flat-square&label=store&labelColor=181816) |
-| [**ursabastin-web**](https://github.com/ursabastin/ursabastin-web) | Personal site live at [ursabastin.me](https://www.ursabastin.me/) | ![Last Commit](https://img.shields.io/github/last-commit/ursabastin/ursabastin-web?style=flat-square&label=updated&labelColor=181816&color=9A6B10) |
-| [**airi**](https://github.com/ursabastin/airi) | Fork of `moeru-ai/airi`, wired over MCP to handle daily tasks on my system | ![Last Commit](https://img.shields.io/github/last-commit/ursabastin/airi?style=flat-square&label=updated&labelColor=181816&color=9A6B10) |
-| [**bca-coursework**](https://github.com/ursabastin/bca-coursework) | Daily college study notes & fundamentals I push myself | ![Last Commit](https://img.shields.io/github/last-commit/ursabastin/bca-coursework?style=flat-square&label=updated&labelColor=181816&color=9A6B10) |
+| Project | What It Is |
+| :--- | :--- |
+| [**nestofpicks.store**](https://nestofpicks.store/) | Live print-on-demand storefront & merchant dashboard deployed on EC2 + Caddy |
+| [**ursabastin-web**](https://github.com/ursabastin/ursabastin-web) | Personal site live at [ursabastin.me](https://www.ursabastin.me/) |
+| [**airi**](https://github.com/ursabastin/airi) | Fork of `moeru-ai/airi`, wired over MCP to handle daily tasks on my system |
+| [**bca-coursework**](https://github.com/ursabastin/bca-coursework) | Daily college study notes & fundamentals I push myself |
 
 ---
 
